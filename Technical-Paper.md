@@ -15,7 +15,9 @@ In terms of software design, this application follows an MVC (**M**odel **V**iew
 This classical design pattern's benefit is its modular structure that enables the **Separation of Concerns**. 
 Properly separated concerns facilitate development because individual sections can be reused and also modified without changing other sections that are not involved in the specific concern.
 
-Nevertheless, this pattern is not followed strictly, as the Views are not realized by a templating system, which strictly divides logic and and markup, but by the frontend framework React.
+Nevertheless, this pattern is not followed strictly, as the Views are not realized by a templating system, which strictly divides logic and and markup, but by usage of the frontend framework React that follows a **component-centered** design pattern.
+
+This allows Javascript logic, HTML and CSS to be encapsulated in a React component and used modularly in web applications.
 
 Mit Hilfe der eingebauten, an XML angelehnten Template-Sprache JSX (Javascript XML) steht optional eine Syntax für die Deklaration von React-Komponenten zur Verfügung, welche es erlaubt, Javascript-Logik, HTML und CSS in eine React-Komponente einzukapseln und modular in Web-Applikationen einzusetzen.
 
