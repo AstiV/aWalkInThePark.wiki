@@ -17,9 +17,4 @@ Properly separated concerns facilitate development because individual sections c
 
 Nevertheless, this pattern is not followed strictly, as the Views are not realized by a templating system, which strictly divides logic and and markup, but by usage of the frontend framework **React** - that follows a **component-centered** design pattern.
 
-This allows Javascript logic, HTML and CSS to be encapsulated in a React component and used modularly in web applications.
-
-Mit Hilfe der eingebauten, an XML angelehnten Template-Sprache JSX (Javascript XML) steht optional eine Syntax für die Deklaration von React-Komponenten zur Verfügung, welche es erlaubt, Javascript-Logik, HTML und CSS in eine React-Komponente einzukapseln und modular in Web-Applikationen einzusetzen.
-
-Anders als bei strikten MVC-Modellen wird in React ein komponentenzentriertes Modell vorgeschlagen, welches Logik für Interaktion und Darstellung innerhalb eines Objekts bündelt. Dies wird insbesondere aufgrund der weitverbreiteten strikten Trennung zwischen Markup und Logik in Form von Templating-Systemen oft kritisch gesehen.
-
+React allows the encapsulation of Javascript logic, HTML and CSS a component which can be used modularly.
