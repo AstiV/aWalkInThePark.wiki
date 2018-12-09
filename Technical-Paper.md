@@ -17,4 +17,7 @@ Properly separated concerns facilitate development because individual sections c
 
 Nevertheless, this pattern is not followed strictly, as the Views are not realized by a templating system, which strictly divides logic and and markup, but by usage of the frontend framework **React** - that follows a **component-centered** design pattern.
 
-React allows the encapsulation of Javascript logic, HTML and CSS a component which can be used modularly.
+React allows the encapsulation of Javascript logic, HTML and CSS within a component which can be used modularly.
+By making use of the concept of a "Virtual Dom", the framework is able to only update changing parts of the DOM which enhances performance.
+
+
