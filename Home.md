@@ -1,1 +1,1 @@
-Welcome to the aWalkInThePark wiki!
+### Welcome to the wiki of a Walk in the Park!
