@@ -8,4 +8,5 @@ This web application is created using the following technologies:
 * MongoDB
 
 ## MVC
-![MVC pattern - RegisFrey [Public domain], from Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/a/a0/MVC-Process.svg)
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/MVC-Process.svg" width="48">
+![MVC pattern - RegisFrey [Public domain], from Wikimedia Commons]()
