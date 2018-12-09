@@ -1,0 +1,1 @@
+library and architectural choices, use of data formats, used algorithms, etc..
