@@ -19,5 +19,3 @@ Nevertheless, this pattern is not followed strictly, as the Views are not realiz
 
 React allows the encapsulation of Javascript logic, HTML and CSS within a component which can be used modularly.
 By making use of the concept of a "Virtual Dom", the framework is able to only update changing parts of the DOM which enhances performance.
-
-
